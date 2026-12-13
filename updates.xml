@@ -1,15 +1,15 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <updates>
-  <item version="1.39.0.0">
-    <title>FSBLauncher 1.39.0 released!</title>
-    <version>1.39.0</version>
-    <url>https://github.com/DocMoebiuz/FlightSimBuilder-Downloads/raw/main/releases/1.39.0/FSBLauncher-Setup.exe</url>
-    <changelog>https://github.com/flightsimbuilder/Flightsimbuilder/releases/tag/1.39.0</changelog>
-    <checksum algorithm="SHA1">317405B318AE0753BD77D0DD43DD2DC9C6E5B72F</checksum>
+  <item version="1.40.0.0">
+    <title>FSBLauncher 1.40.0 released!</title>
+    <version>1.40.0</version>
+    <url>https://github.com/DocMoebiuz/FlightSimBuilder-Downloads/raw/main/releases/1.40.0/FSBLauncher-Setup.exe</url>
+    <changelog>https://github.com/flightsimbuilder/Flightsimbuilder/releases/tag/1.40.0</changelog>
+    <checksum algorithm="SHA1">F502065EF3C10A1305D0948B5E374093667DD0D2</checksum>
     <beta>no</beta>
     <releasenotes>
-      <note type="feature" title="Add Left Switch Panel">The new FligthSimBuilder Left Switch Panel is now supported in Hub and comes with mappings for MSFS and X-Plane.</note>
-      <note type="feature" title="Flight recorder uses runway data from Sim API (MSFS)">Flight recorder now uses runway data from the Sim API in MSFS for more accurate recordings for FlightSimSocial.com.</note>
+      <note type="feature" title="G600TXi - Map View">Integrate the Map View for our G600TXi profile.</note>
+      <note type="feature" title="G600TXi - TDS GTN750 Flight Plan Data">Show active flight data information from TDS GTN750</note>
     </releasenotes>
   </item>
 </updates>
